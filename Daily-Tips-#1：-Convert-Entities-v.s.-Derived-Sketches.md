@@ -7,6 +7,7 @@ __Convert Entities__ projects existing model edges or faces onto your current sk
 __Derived Sketches__ copy an entire existing sketch to a new plane or face, maintaining a direct link, but often with less flexibility than Convert Entities for individual edges
 (![Derived Sketches](https://github.com/Grisson/solidworks_learning_notes/blob/main/resources/images/tip1_Derived_Sketch.png))
 
+## My understanding
 Note: 
 - To enable the "Derived Sketches" menu item, you have to select a sketch and plane first.
 - If the original sketch is updated, both converted entities and derived sketch will be updated. 
